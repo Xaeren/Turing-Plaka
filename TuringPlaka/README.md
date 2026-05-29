@@ -87,14 +87,14 @@ REJECT → Red durumu
 
 ---
 
+## 🖥️ Geliştirici
+[Xaeren]
+
+---
+
 ## 📦 Kurulum
 
 ### 1. Gereksinimler
 
 ```bash
 pip install PySide6
-
----
-
-## 🖥️ Geliştirici
-[Ahmet Eren ONAL]
